@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SHIVANI – Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-blue-50 via-white to-blue-100 text-gray-800 font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-white/70 backdrop-blur-lg shadow z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-700 tracking-wide hover:text-blue-900 transition">SHIVANI KUMARI</h1>
+      <ul class="flex space-x-6 text-gray-700 font-medium">
+        <li><a href="#home" class="hover:text-blue-600 transition duration-300">Home</a></li>
+        <li><a href="#photo" class="hover:text-blue-600 transition duration-300">Photo</a></li>
+        <li><a href="#about" class="hover:text-blue-600 transition duration-300">About</a></li>
+        <li><a href="#skills" class="hover:text-blue-600 transition duration-300">Skills</a></li>
+        <li><a href="#projects" class="hover:text-blue-600 transition duration-300">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-600 transition duration-300">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="pt-24 pb-32 bg-gradient-to-r from-blue-100 via-white to-pink-100">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-extrabold mt-6 mb-4 text-blue-800">Hi, I'm SHIVANI KUMARI</h2>
+      <p class="text-lg text-blue-600 italic">Full Stack Developer | React Enthusiast | Creative Coder</p>
+      <a href="Resume.pdf" class="mt-6 inline-block px-6 py-3 bg-gradient-to-r from-blue-500 to-blue-700 text-white font-semibold rounded-full hover:scale-105 hover:from-blue-600 hover:to-blue-800 transition duration-300 shadow-md">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Photo Section -->
+  <section id="photo" class="py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+    
+    <!-- Left: Image Card -->
+    <div class="bg-white shadow-lg rounded-4xl p-6 text-center hover:shadow-8xl transform hover:scale-105 transition">
+      <img src="img.jpg" alt="SHIVANI Photo" class="w-40 h-40 rounded-full mx-auto shadow mb-4">
+      <h3 class="text-xl font-bold text-blue-700">SHIVANI KUMARI</h3>
+      <p class="text-gray-600 mt-1">Full Stack Developer</p>
+    </div>
+
+    <!-- Right: Bio Text -->
+    <div class="text-gray-700">
+      <h4 class="text-2xl font-semibold mb-4">Hey there! 👋</h4>
+      <p class="mb-4">
+        I'm <span class="font-semibold text-blue-600">SHIVANI KUMARI</span>, a passionate and detail-oriented full stack developer. Currently pursuing my studies at <span class="font-medium text-gray-900">Teerthanker Mahaveer University</span>, I love crafting responsive and visually engaging web experiences using React, Tailwind CSS, and modern JavaScript frameworks.
+      </p>
+      <p class="mb-4">
+        While my heart beats for beautiful frontend design, I'm also diving deeper into the world of full stack development—exploring backend technologies and creating real-world applications like chat apps, dashboards, and collaborative editors.
+      </p>
+      <p>
+        I'm always excited to connect, collaborate, and grow alongside creative minds. Let’s build something meaningful together! 💻✨
+      </p>
+    </div>
+    
+  </div>
+</section>
+<!-- About Section -->
+  <section id="about" class="py-24 bg-grey-100 dark:bg-gray-900">
+  <div class="max-w-6xl mx-auto px-6 space-y-12">
+    
+    <!-- Section Heading -->
+    <div class="text-center">
+      <h2 class="text-4xl font-bold text-blue-700 dark:text-blue-400 mb-4">About Me</h2>
+      <p class="text-gray-600 dark:text-gray-300 text-base max-w-2xl mx-auto">
+        I believe in learning by doing and transforming ideas into user-friendly, meaningful web experiences.
+      </p>
+    </div>
+
+    <!-- Info Grid -->
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- My Journey -->
+      <div class="bg-blue-50 dark:bg-gray-800 border-l-4 border-blue-500 p-6 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <h3 class="text-2xl font-semibold text-blue-700 dark:text-blue-400 mb-3">My Journey 🚀</h3>
+        <p class="text-gray-700 dark:text-gray-300">
+          I'm currently learning full stack development—exploring frontend tools like React and backend technologies to build functional projects. Most of my skills come from personal work, university projects, and hands-on practice.
+        </p>
+      </div>
+
+      <!-- Looking Forward -->
+      <div class="bg-blue-50 dark:bg-gray-800 border-l-4 border-blue-500 p-6 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <h3 class="text-2xl font-semibold text-blue-700 dark:text-blue-400 mb-3">Looking Forward 🌱</h3>
+        <p class="text-gray-700 dark:text-gray-300">
+          Eager to keep building real-world applications and learn from team experiences. I’m focused on improving my development workflow and creating responsive, user-centered designs.
+        </p>
+      </div>
+
+      <!-- Education -->
+      <div class="bg-blue-50 dark:bg-gray-800 border-l-4 border-blue-500 p-6 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <h3 class="text-2xl font-semibold text-blue-700 dark:text-blue-400 mb-3">Education 🎓</h3>
+        <p class="text-gray-700 dark:text-gray-300">
+          B.Tech in Computer Science Engineering<br>
+          Teerthanker Mahaveer University<br>
+          Graduation Year: 2027
+        </p>
+      </div>
+
+      <!-- Core Interests -->
+      <div class="bg-blue-50 dark:bg-gray-800 border-l-4 border-blue-500 p-6 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <h3 class="text-2xl font-semibold text-blue-700 dark:text-blue-400 mb-3">Core Interests 💡</h3>
+        <p class="text-gray-700 dark:text-gray-300">
+          Web Development, User Experience Design, React.js, Tailwind CSS, and exploring AI fundamentals
+        </p>
+      </div>
+
+      <!-- Achievements -->
+      <div class="bg-blue-50 dark:bg-gray-800 border-l-4 border-blue-500 p-6 rounded-xl shadow-md hover:shadow-xl transition duration-300 md:col-span-2">
+        <h3 class="text-2xl font-semibold text-blue-700 dark:text-blue-400 mb-3">Achievements 🏆</h3>
+        <ul class="list-disc pl-6 text-gray-700 dark:text-gray-300 space-y-2">
+          <li>📁 Built multiple responsive projects including chat apps, dashboards, and portfolio websites</li>
+          <li>🔧 Practiced frontend and backend workflows using React, Tailwind CSS, and REST APIs</li>
+          <li>🎨 Focused on dark mode support, modal UI components, and accessibility improvements</li>
+          <li>💬 Engaged in college projects and online forums to grow through feedback and collaboration</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Stats Row -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center mt-8">
+      <div class="bg-white dark:bg-gray-800 border border-blue-500 rounded-xl p-4 shadow-md hover:shadow-xl transform hover:scale-[1.03] transition duration-300">
+        <p class="text-3xl font-bold text-blue-700 dark:text-blue-400">5+</p>
+        <p class="text-sm text-gray-700 dark:text-gray-300 mt-1">Projects Completed</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 border border-blue-500 rounded-xl p-4 shadow-md hover:shadow-xl transform hover:scale-[1.03] transition duration-300">
+        <p class="text-3xl font-bold text-blue-700 dark:text-blue-400">4+</p>
+        <p class="text-sm text-gray-700 dark:text-gray-300 mt-1">Tech Tools Explored</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 border border-blue-500 rounded-xl p-4 shadow-md hover:shadow-xl transform hover:scale-[1.03] transition duration-300">
+        <p class="text-3xl font-bold text-blue-700 dark:text-blue-400">100%</p>
+        <p class="text-sm text-gray-700 dark:text-gray-300 mt-1">Dedication</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 border border-blue-500 rounded-xl p-4 shadow-md hover:shadow-xl transform hover:scale-[1.03] transition duration-300">
+        <p class="text-3xl font-bold text-blue-700 dark:text-blue-400">∞</p>
+        <p class="text-sm text-gray-700 dark:text-gray-300 mt-1">Ideas</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Skill Section -->
+ <section id="skills" class="py-24 bg-white dark:bg-gray-900 ">
+  <div class="max-w-6xl mx-auto px-6 space-y-12">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-8 bg-grey">
+      <h2 class="text-4xl font-bold text-blue-700 dark:text-blue-400 mb-3">Skills & Proficiency 💼</h2>
+      <p class="text-base text-gray-600 dark:text-gray-300">
+        Technologies I use to build full stack experiences with responsive design, real-time features, and intuitive UI.
+      </p>
+    </div>
+
+    <!-- Skills Grid -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
+      
+      <!-- Skill Item -->
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <p class="text-lg font-semibold text-gray-800 dark:text-white mb-2">HTML & CSS</p>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-blue-600 h-4 rounded-full transition-all duration-300" style="width: 95%;"></div>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <p class="text-lg font-semibold text-gray-800 dark:text-white mb-2">JavaScript (ES6+)</p>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-blue-600 h-4 rounded-full transition-all duration-300" style="width: 90%;"></div>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <p class="text-lg font-semibold text-gray-800 dark:text-white mb-2">React.js</p>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-blue-600 h-4 rounded-full transition-all duration-300" style="width: 88%;"></div>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <p class="text-lg font-semibold text-gray-800 dark:text-white mb-2">Tailwind CSS</p>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-blue-600 h-4 rounded-full transition-all duration-300" style="width: 85%;"></div>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <p class="text-lg font-semibold text-gray-800 dark:text-white mb-2">API Integration</p>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-blue-600 h-4 rounded-full transition-all duration-300" style="width: 80%;"></div>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <p class="text-lg font-semibold text-gray-800 dark:text-white mb-2">Node.js</p>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-blue-600 h-4 rounded-full transition-all duration-300" style="width: 70%;"></div>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <p class="text-lg font-semibold text-gray-800 dark:text-white mb-2">MongoDB</p>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-blue-600 h-4 rounded-full transition-all duration-300" style="width: 68%;"></div>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <p class="text-lg font-semibold text-gray-800 dark:text-white mb-2">Responsive Design</p>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-blue-600 h-4 rounded-full transition-all duration-300" style="width: 90%;"></div>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+        <p class="text-lg font-semibold text-gray-800 dark:text-white mb-2">Debugging & Optimization</p>
+        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-4">
+          <div class="bg-blue-600 h-4 rounded-full transition-all duration-300" style="width: 82%;"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- Projects Section -->
+  <section id="projects" class="py-24 bg-grey-100">
+    <div class="max-w-6xl mx-auto px-6 ">
+      <h2 class="text-4xl font-bold text-blue-700 dark:text-blue-400 mb-3 text-center ">Projects 💻 </h2>
+      <p class="text-base text-gray-600 dark:text-gray-300 text-center">A glimpse into the real-world projects I've designed and developed to turn concepts into functional, responsive web applications.
+</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Dynamic Project Cards -->
+        <div class="bg-white rounded-xl shadow-lg p-5 hover:shadow-2xl transform hover:-translate-y-1 transition">
+          <img src="Real-Time-Chat-application.jpg" alt="Chat App Screenshot" class="rounded mb-4 object-cover"/>
+          <h3 class="text-lg font-bold text-blue-700 mb-2">Real-Time Chat App</h3>
+          <p class="text-sm text-gray-600 mb-2">A real-time messaging application built using React, WebSocket, and CSS. It enables users to chat instantly with sleek UI components, live message updates, and socket-based communication—designed for fast and fluid conversations across browsers.
+</p>
+          <button onclick="document.getElementById('chatModal').classList.remove('hidden')" class="text-blue-600 hover:underline">View Code</button>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-5 hover:shadow-2xl transform hover:-translate-y-1 transition">
+          <img src="Document-editor.jpg" alt="Doc Editor Screenshot" class="rounded mb-4 object-cover"/>
+          <h3 class="text-lg font-bold text-blue-700 mb-2">Document Editor</h3>
+          <p class="text-sm text-gray-600 mb-2">A collaborative document editor built with React, CSS, and MongoDB. It featuring real-time content updates, smooth UI interactions, and scalable component structure. Designed to emulate the functionality of cloud-based editing platforms with a modern, minimal look.
+</p>
+          <button onclick="document.getElementById('docModal').classList.remove('hidden')" class="text-blue-600 hover:underline">View Code</button>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-5 hover:shadow-2xl transform hover:-translate-y-1 transition">
+          <img src="News-API.jpg" alt="API Dashboard Screenshot" class="rounded mb-4 object-cover"/>
+          <h3 class="text-lg font-bold text-blue-700 mb-2">NewAPI Dashboard</h3>
+           <p class="text-sm text-gray-600 mb-2"> A dynamic and data-driven dashboard built with HTML, CSS and Java Script. It integrate external News APIs to fetch and display the latest headlines. Includes category filtering, real-time updates, and a responsive interface for browsing news effortlessly.
+</p>
+          <button onclick="document.getElementById('apiModal').classList.remove('hidden')" class="text-blue-600 hover:underline">View Code</button>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-5 hover:shadow-2xl transform hover:-translate-y-1 transition">
+          <img src="Portfolio.jpg" alt="Portfolio Screenshot" class="rounded mb-4 object-cover"/>
+          <h3 class="text-lg font-bold text-blue-700 mb-2">Portfolio Website</h3>
+          <p class="text-sm text-gray-600 mb-2">A personalized portfolio website built using HTML and Tailwind CSS, designed to showcase my frontend projects, development skills, and design sensibilities. Featuring smooth navigation, responsive layouts, and interactive modals to create a professional and engaging user experience.
+</p>
+          <button onclick="document.getElementById('portfolioModal').classList.remove('hidden')" class="text-blue-600 hover:underline">View Code</button>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-5 hover:shadow-2xl transform hover:-translate-y-1 transition">
+          <img src="Landing-page.jpg" alt="Landing Page Screenshot" class="rounded mb-4 object-cover"/>
+          <h3 class="text-lg font-bold text-blue-700 mb-2">Landing Page</h3>
+          <p class="text-sm text-gray-600 mb-2"> A visually engaging and responsive landing page crafted with HTML, CSS, and JavaScript. It features smooth scroll animations, bold call-to-action elements, and modern design aesthetics—optimized for showcasing products, portfolios, or services with flair.
+</p>
+          <button onclick="document.getElementById('landingModal').classList.remove('hidden')" class="text-blue-600 hover:underline">View Code</button>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-5 hover:shadow-2xl transform hover:-translate-y-1 transition">
+          <img src="Spotify-clone.jpg" alt="Spotify Clone Screenshot" class="rounded mb-4 object-cover"/>
+          <h3 class="text-lg font-bold text-blue-700 mb-2">Spotify Clone</h3>
+          <p class="text-sm text-gray-600 mb-2">Visually rich and responsive music streaming interface built with HTML, CSS and JavaScript. It features playlist navigation, interactive media controls, and modular components to emulate the feel of a real-world streaming app—all styled with a clean UI and smooth transitions.
+</p>
+.</p>
+          <button onclick="document.getElementById('spotifyModal').classList.remove('hidden')" class="text-blue-600 hover:underline">View Code</button>
+        </div>
+      </div>
+    </div>
+ </section>
+ <!-- Chat App Modal -->
+<div id="chatModal" class="fixed inset-0 bg-black/60 flex items-center justify-center hidden z-50">
+  <div class="bg-white p-6 rounded-xl shadow-lg max-w-2xl w-full relative">
+    <h3 class="text-xl font-bold text-blue-700 mb-4">Real-Time Chat App Code</h3>
+    <pre class="bg-gray-100 p-4 rounded text-sm text-gray-800 overflow-x-auto">
+<span class="text-blue-600">// ChatApp.js</span>
+import React from 'react';
+import './ChatApp.css';
+
+function ChatApp() {
+  return (
+    &lt;div className="chat-container"&gt;
+      &lt;h2&gt;Welcome to the Chat!&lt;/h2&gt;
+      &lt;div className="message-window"&gt;
+        {/* Messages will be rendered here */}
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+}
+
+export default ChatApp;
+    </pre>
+    <!-- Close Button -->
+    <button onclick="document.getElementById('chatModal').classList.add('hidden')" class="absolute top-2 right-4 text-xl font-bold text-gray-600 hover:text-red-600">×</button>
+  </div>
+</div>
+<!-- Document Editor Modal -->
+<div id="docModal" class="fixed inset-0 bg-black/60 flex items-center justify-center hidden z-50">
+  <div class="bg-white p-6 rounded-xl shadow-lg max-w-2xl w-full relative">
+    <h3 class="text-xl font-bold text-blue-700 mb-4">Document Editor Code</h3>
+    <pre class="bg-gray-100 p-4 rounded text-sm text-gray-800 overflow-x-auto">
+<span class="text-blue-600">// DocumentEditor.js</span>
+import React, { useState } from 'react';
+
+function DocumentEditor() {
+  const [text, setText] = useState('');
+
+  return (
+    &lt;div className="editor"&gt;
+      &lt;textarea
+        value={text}
+        onChange={(e) =&gt; setText(e.target.value)}
+        className="w-full h-64 p-4 border rounded-md"
+        placeholder="Start typing..."&gt;
+      &lt;/textarea&gt;
+    &lt;/div&gt;
+  );
+}
+
+export default DocumentEditor;
+    </pre>
+    <button onclick="document.getElementById('docModal').classList.add('hidden')" class="absolute top-2 right-4 text-xl font-bold text-gray-600 hover:text-red-600">×</button>
+  </div>
+</div>
+<!-- NewAPI Modal -->
+<div id="apiModal" class="fixed inset-0 bg-black/60 flex items-center justify-center hidden z-50">
+  <div class="bg-white p-6 rounded-xl shadow-lg max-w-2xl w-full relative">
+    <h3 class="text-xl font-bold text-blue-700 mb-4">NewAPI Dashboard Code</h3>
+    <pre class="bg-gray-100 p-4 rounded text-sm text-gray-800 overflow-x-auto">
+<span class="text-blue-600">// Dashboard.jsx</span>
+import React, { useEffect, useState } from 'react';
+
+function APIDashboard() {
+  const [data, setData] = useState([]);
+
+  useEffect(() => {
+    fetch('/api/metrics')
+      .then((res) => res.json())
+      .then((json) => setData(json));
+  }, []);
+
+  return (
+    &lt;div className="dashboard-container"&gt;
+      &lt;h2&gt;API Analytics&lt;/h2&gt;
+      {data.map(item =&gt; (
+        &lt;div key={item.id} className="data-card"&gt;
+          &lt;p&gt;{item.name}: {item.value}&lt;/p&gt;
+        &lt;/div&gt;
+      ))}
+    &lt;/div&gt;
+  );
+}
+
+export default APIDashboard;
+    </pre>
+    <button onclick="document.getElementById('apiModal').classList.add('hidden')" class="absolute top-2 right-4 text-xl font-bold text-gray-600 hover:text-red-600">×</button>
+  </div>
+</div>
+<!-- Portfolio Website Modal -->
+<div id="portfolioModal" class="fixed inset-0 bg-black/60 flex items-center justify-center hidden z-50">
+  <div class="bg-white p-6 rounded-xl shadow-lg max-w-2xl w-full relative">
+    <h3 class="text-xl font-bold text-blue-700 mb-4">Portfolio Website Code</h3>
+    <pre class="bg-gray-100 p-4 rounded text-sm text-gray-800 overflow-x-auto">
+<span class="text-blue-600">// index.html</span>
+&lt;section id="hero" className="min-h-screen flex items-center justify-center"&gt;
+  &lt;div className="text-center"&gt;
+    &lt;h1 className="text-5xl font-bold"&gt;Hi, I'm SHIVANI&lt;/h1&gt;
+    &lt;p className="mt-4 text-gray-600"&gt;Frontend Developer | React & Tailwind&lt;/p&gt;
+    &lt;a href="#projects" className="mt-6 inline-block px-6 py-3 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition"&gt;
+      View My Work
+    &lt;/a&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+    </pre>
+    <button onclick="document.getElementById('portfolioModal').classList.add('hidden')" class="absolute top-2 right-4 text-xl font-bold text-gray-600 hover:text-red-600">×</button>
+  </div>
+</div>
+<!-- Landing Page Modal -->
+<div id="landingModal" class="fixed inset-0 bg-black/60 flex items-center justify-center hidden z-50">
+  <div class="bg-white p-6 rounded-xl shadow-lg max-w-2xl w-full relative">
+    <h3 class="text-xl font-bold text-purple-700 mb-4">Landing Page Code</h3>
+    <pre class="bg-gray-100 p-4 rounded text-sm text-gray-800 overflow-x-auto">
+<span class="text-purple-600">// index.html</span>
+&lt;section id="cta" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-500 to-purple-600"&gt;
+  &lt;div className="text-center text-white"&gt;
+    &lt;h1 className="text-5xl font-bold animate-fade-in"&gt;Welcome to My Product&lt;/h1&gt;
+    &lt;p className="mt-4 text-lg"&gt;Boost your business with our solution.&lt;/p&gt;
+    &lt;a href="#contact" className="mt-6 inline-block px-6 py-3 bg-white text-blue-600 font-semibold rounded-full shadow hover:bg-gray-100 transition"&gt;
+      Get Started
+    &lt;/a&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+    </pre>
+    <button onclick="document.getElementById('landingModal').classList.add('hidden')" class="absolute top-2 right-4 text-xl font-bold text-gray-600 hover:text-red-600">×</button>
+  </div>
+</div>
+<!-- Spotify Clone Modal -->
+<div id="spotifyModal" class="fixed inset-0 bg-black/60 flex items-center justify-center hidden z-50">
+  <div class="bg-white p-6 rounded-xl shadow-lg max-w-2xl w-full relative">
+    <h3 class="text-xl font-bold text-green-600 mb-4">Spotify Clone Code</h3>
+    <pre class="bg-gray-100 p-4 rounded text-sm text-gray-800 overflow-x-auto">
+<span class="text-green-600">// App.jsx</span>
+import React from 'react';
+import Player from './components/Player';
+import Sidebar from './components/Sidebar';
+
+function SpotifyApp() {
+  return (
+    &lt;div className="flex bg-black text-white min-h-screen"&gt;
+      &lt;Sidebar /&gt;
+      &lt;div className="flex-1"&gt;
+        &lt;h1 className="text-3xl font-bold p-6"&gt;Now Playing&lt;/h1&gt;
+        &lt;Player /&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+}
+
+export default SpotifyApp;
+    </pre>
+    <button onclick="document.getElementById('spotifyModal').classList.add('hidden')" class="absolute top-2 right-4 text-xl font-bold text-gray-600 hover:text-red-600">×</button>
+  </div>
+</div>
+<!-- Contact Section -->
+   <section id="contact" class="py-24 bg-white dark:bg-gray-900">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Main Heading -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-blue-700 dark:text-white mb-3">Get in Touch ✨</h2>
+      <p class="text-base text-gray-600 dark:text-gray-300">
+        Whether you're ready to collaborate or just want to say hi, I'd love to hear from you!
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 items-start">
+      
+      <!-- Left: Let's Connect -->
+      <div class="text-left">
+        <h2 class="text-3xl font-bold text-gray-800 dark:text-white mb-6">Let's Connect 👩‍💻</h2>
+        <p class="text-gray-600 dark:text-gray-300 text-base mb-6 leading-relaxed">
+          Have a question, collaboration idea, or just want to say hi? I'm always excited to chat and connect! 😊
+        </p>
+
+        <div class="grid gap-6">
+
+          <!-- Email Box -->
+          <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-4 shadow hover:shadow-xl transform hover:scale-[1.03] transition duration-300">
+            <p class="text-lg text-gray-800 dark:text-white font-medium flex items-center gap-2">
+              📧 Email:
+              <a href="mailto:your@email.com" class="text-blue-600 dark:text-blue-400 hover:underline">your@email.com</a>
+            </p>
+          </div>
+
+          <!-- Phone Box -->
+          <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-4 shadow hover:shadow-xl transform hover:scale-[1.03] transition duration-300">
+            <p class="text-lg text-gray-800 dark:text-white font-medium flex items-center gap-2">
+              📞 Phone:
+              <span class="text-gray-700 dark:text-gray-300">+91-XXXXXXXXXX</span>
+            </p>
+          </div>
+
+          <!-- Location Box -->
+          <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-4 shadow hover:shadow-xl transform hover:scale-[1.03] transition duration-300">
+            <p class="text-lg text-gray-800 dark:text-white font-medium flex items-center gap-2">
+              📍 Location:
+              <span class="text-gray-700 dark:text-gray-300">Baghmara, Jharkhand, India</span>
+            </p>
+          </div>
+
+          <!-- LinkedIn Box -->
+          <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-4 shadow hover:shadow-xl transform hover:scale-[1.03] transition duration-300">
+            <p class="text-lg text-gray-800 dark:text-white font-medium flex items-center gap-2">
+              🔗 LinkedIn:
+              <a href="https://linkedin.com/in/your-linkedin" target="_blank" class="text-blue-600 dark:text-blue-400 hover:underline">linkedin.com/in/your-linkedin</a>
+            </p>
+          </div>
+
+        </div>
+      </div>
+      
+      <!-- Right: Send a Message -->
+      <div>
+        <h2 class="text-3xl font-bold text-gray-800 dark:text-white mb-6">Send a Message</h2>
+        <form class="bg-gray-50 dark:bg-gray-800 rounded-xl shadow-lg p-6 space-y-5 hover:shadow-xl transition">
+          <div>
+            <label for="name" class="block text-gray-700 dark:text-gray-300 font-semibold mb-1">Full Name</label>
+            <input type="text" id="name" class="w-full border border-gray-300 dark:border-gray-600 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400 dark:bg-gray-900 dark:text-white transition" placeholder="Your Name">
+          </div>
+          <div>
+            <label for="email" class="block text-gray-700 dark:text-gray-300 font-semibold mb-1">Email Address</label>
+            <input type="email" id="email" class="w-full border border-gray-300 dark:border-gray-600 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400 dark:bg-gray-900 dark:text-white transition" placeholder="Your Email">
+          </div>
+          <div>
+            <label for="subject" class="block text-gray-700 dark:text-gray-300 font-semibold mb-1">Subject</label>
+            <input type="text" id="subject" class="w-full border border-gray-300 dark:border-gray-600 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400 dark:bg-gray-900 dark:text-white transition" placeholder="Subject">
+          </div>
+          <div>
+            <label for="message" class="block text-gray-700 dark:text-gray-300 font-semibold mb-1">Message</label>
+            <textarea id="message" rows="4" class="w-full border border-gray-300 dark:border-gray-600 rounded-lg px-4 py-2 resize-none focus:outline-none focus:ring-2 focus:ring-blue-400 dark:bg-gray-900 dark:text-white transition" placeholder="Type your message here..."></textarea>
+          </div>
+          <button type="submit" class="mt-6 inline-block px-6 py-3 bg-gradient-to-r from-blue-500 to-blue-700 text-white font-semibold rounded-full hover:scale-105 hover:from-blue-600 hover:to-blue-800 transition duration-300 shadow-md">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section> 
+ <!-- Footer Section
+  -->
+<footer class="bg-blue-800 text-white py-10 mt-10">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center text-sm">
+    
+    <!-- Column 1: Name & Title -->
+    <div class="text-left">
+      <h4 class="text-white text-xl font-bold mb-2">SHIVANI KUMARI</h4>
+      <p>Full Stack Developer</p>
+    </div>
+
+    <!-- Column 2: Social Links -->
+    <div class="text-left md:text-right">
+      <h4 class="text-white text-lg font-semibold mb-2">Follow Me</h4>
+      <div class="flex md:justify-end space-x-4">
+        <a href="https://www.linkedin.com/in/shivani-kumari-939b91331?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="hover:text-blue-400 transition">LinkedIn</a>
+        <a href="https://github.com/your-github" target="_blank" class="hover:text-gray-300 transition">GitHub</a>
+        <a href="https://twitter.com/your-twitter" target="_blank" class="hover:text-blue-300 transition">Twitter</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Line -->
+  <div class="mt-8 text-center text-xs text-gray-300">
+    © 2025 SHIVANI. All rights reserved.
+  </div>
+</footer>
